@@ -1,0 +1,6 @@
+{
+ "format": 1,
+ "note": "Signed DMOD launcher list. Read it with tools/dmod_release.py status.",
+ "data": "ewogImZvcm1hdCI6IDEsCiAic2VyaWFsIjogMiwKICJkYXRlIjogIjIwMjYtMTItMDdUMTg6NDQ6NDlaIiwKICJsYXRlc3QiOiBudWxsLAogIm1pbmltdW0iOiBudWxsLAogImV0czIiOiBbCiAgewogICAidmVyc2lvbiI6ICIxLjYyLjMuMyIsCiAgICJkbW9kIjogIjAuNS4wIgogIH0KIF0KfQ==",
+ "sig": "vOuuzqwTHgGwaWEMILoMcmDeZuegGRVkKmfeIxK53V6dwXbWaNTXTlZ46FzRgNgtbqQx6s4cwqXW8jvPciy+jQ=="
+}
